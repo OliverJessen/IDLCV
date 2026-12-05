@@ -1,0 +1,133 @@
+Device: cuda
+{
+  "backbone": "resnet18",
+  "pretrained": true,
+  "bbox_reg": true,
+  "crop_size": 224,
+  "context": 0.1,
+  "dropout": 0.3,
+  "neg_ratio": 3.0,
+  "class_weight": 1.0,
+  "epochs": 10,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "bbox_weight": 1.0,
+  "seed": 42
+}
+Train proposals (incl. GT boxes): {'background': 332701, 'pothole': 11941}
+Val proposals: {'background': 33953, 'pothole': 1274}
+Samples per epoch: 47764 (11941 pos + 35823 neg of 332701)
+[01/10] loss 0.5739 (cls 0.2238, box 0.3501) train-acc 0.899 | val loss 0.1053 acc 0.9592 bal-acc 0.9316 pothole-acc 0.902 prec 0.467 PR-AUC 0.8421 | 120s
+[02/10] loss 0.2928 (cls 0.0889, box 0.2039) train-acc 0.966 | val loss 0.0797 acc 0.9704 bal-acc 0.9299 pothole-acc 0.886 prec 0.558 PR-AUC 0.8402 | 96s
+[03/10] loss 0.2164 (cls 0.0636, box 0.1528) train-acc 0.977 | val loss 0.0854 acc 0.9671 bal-acc 0.9350 pothole-acc 0.900 prec 0.526 PR-AUC 0.8655 | 95s
+[04/10] loss 0.1666 (cls 0.0475, box 0.1191) train-acc 0.982 | val loss 0.0595 acc 0.9786 bal-acc 0.9190 pothole-acc 0.855 prec 0.657 PR-AUC 0.8602 | 96s
+[05/10] loss 0.1350 (cls 0.0353, box 0.0998) train-acc 0.988 | val loss 0.0490 acc 0.9849 bal-acc 0.8913 pothole-acc 0.790 prec 0.792 PR-AUC 0.8639 | 95s
+[06/10] loss 0.1098 (cls 0.0261, box 0.0837) train-acc 0.991 | val loss 0.0525 acc 0.9830 bal-acc 0.9111 pothole-acc 0.834 prec 0.732 PR-AUC 0.8774 | 96s
+[07/10] loss 0.0899 (cls 0.0189, box 0.0711) train-acc 0.993 | val loss 0.0516 acc 0.9838 bal-acc 0.9078 pothole-acc 0.826 prec 0.752 PR-AUC 0.8755 | 96s
+[08/10] loss 0.0787 (cls 0.0156, box 0.0630) train-acc 0.995 | val loss 0.0491 acc 0.9852 bal-acc 0.9006 pothole-acc 0.809 prec 0.788 PR-AUC 0.8820 | 95s
+[09/10] loss 0.0728 (cls 0.0139, box 0.0589) train-acc 0.995 | val loss 0.0503 acc 0.9856 bal-acc 0.8970 pothole-acc 0.801 prec 0.801 PR-AUC 0.8797 | 95s
+[10/10] loss 0.0691 (cls 0.0132, box 0.0558) train-acc 0.996 | val loss 0.0505 acc 0.9853 bal-acc 0.9006 pothole-acc 0.809 prec 0.790 PR-AUC 0.8788 | 96s
+Best val PR-AUC 0.8820. Saved to results/classifier/resnet18
+Device: cuda
+{
+  "backbone": "simple",
+  "pretrained": false,
+  "bbox_reg": true,
+  "crop_size": 224,
+  "context": 0.1,
+  "dropout": 0.3,
+  "neg_ratio": 3.0,
+  "class_weight": 1.0,
+  "epochs": 10,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "bbox_weight": 1.0,
+  "seed": 42
+}
+Train proposals (incl. GT boxes): {'background': 332701, 'pothole': 11941}
+Val proposals: {'background': 33953, 'pothole': 1274}
+Samples per epoch: 47764 (11941 pos + 35823 neg of 332701)
+[01/10] loss 0.8292 (cls 0.4084, box 0.4208) train-acc 0.812 | val loss 0.1605 acc 0.9504 bal-acc 0.7767 pothole-acc 0.589 prec 0.380 PR-AUC 0.4557 | 179s
+[02/10] loss 0.6936 (cls 0.2990, box 0.3947) train-acc 0.876 | val loss 0.2860 acc 0.8708 bal-acc 0.8612 pothole-acc 0.851 prec 0.199 PR-AUC 0.5045 | 177s
+[03/10] loss 0.6406 (cls 0.2635, box 0.3772) train-acc 0.892 | val loss 0.1093 acc 0.9706 bal-acc 0.8178 pothole-acc 0.653 prec 0.584 PR-AUC 0.6405 | 177s
+[04/10] loss 0.6009 (cls 0.2419, box 0.3590) train-acc 0.900 | val loss 0.1535 acc 0.9436 bal-acc 0.8544 pothole-acc 0.758 prec 0.365 PR-AUC 0.5964 | 177s
+[05/10] loss 0.5723 (cls 0.2234, box 0.3490) train-acc 0.908 | val loss 0.0894 acc 0.9744 bal-acc 0.8364 pothole-acc 0.688 prec 0.635 PR-AUC 0.7113 | 177s
+[06/10] loss 0.5448 (cls 0.2083, box 0.3364) train-acc 0.916 | val loss 0.1341 acc 0.9519 bal-acc 0.8897 pothole-acc 0.823 prec 0.416 PR-AUC 0.7377 | 177s
+[07/10] loss 0.5181 (cls 0.1914, box 0.3267) train-acc 0.924 | val loss 0.1005 acc 0.9682 bal-acc 0.8653 pothole-acc 0.754 prec 0.544 PR-AUC 0.7279 | 177s
+[08/10] loss 0.4973 (cls 0.1790, box 0.3183) train-acc 0.929 | val loss 0.1353 acc 0.9509 bal-acc 0.8971 pothole-acc 0.839 prec 0.412 PR-AUC 0.7178 | 178s
+[09/10] loss 0.4794 (cls 0.1704, box 0.3090) train-acc 0.931 | val loss 0.0915 acc 0.9703 bal-acc 0.8780 pothole-acc 0.779 prec 0.564 PR-AUC 0.7469 | 177s
+[10/10] loss 0.4671 (cls 0.1628, box 0.3043) train-acc 0.934 | val loss 0.0982 acc 0.9681 bal-acc 0.8849 pothole-acc 0.795 prec 0.540 PR-AUC 0.7470 | 177s
+Best val PR-AUC 0.7470. Saved to results/classifier/simple
+run=resnet18 | backbone=resnet18 | pretrained=True | accuracy=0.9852 | balanced_accuracy=0.9006 | pothole_accuracy=0.8093 | background_accuracy=0.9918 | precision=0.7882 | f1=0.7986 | pr_auc=0.8820 | roc_auc=0.9902 | best_f1_threshold=0.5607 | best_f1=0.8082 | majority_baseline=0.9638
+run=simple | backbone=simple | pretrained=False | accuracy=0.9681 | balanced_accuracy=0.8849 | pothole_accuracy=0.7951 | background_accuracy=0.9746 | precision=0.5400 | f1=0.6432 | pr_auc=0.7470 | roc_auc=0.9670 | best_f1_threshold=0.7718 | best_f1=0.6918 | majority_baseline=0.9638
+Saved results/classifier/comparison.csv
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 30589714: <pothole_cls> in cluster <dcc> Done
+
+Job <pothole_cls> was submitted from host <hpclogin1> by user <s245469> in cluster <dcc> at Sat Dec  5 01:51:01 2026
+Job was executed on host(s) <4*n-62-18-13>, in queue <c02516>, as user <s245469> in cluster <dcc> at Sat Dec  5 01:51:04 2026
+</zhome/18/e/217329> was used as the home directory.
+</zhome/18/e/217329/02516/project4> was used as the working directory.
+Started at Sat Dec  5 01:51:04 2026
+Terminated at Sat Dec  5 02:39:39 2026
+Results reported at Sat Dec  5 02:39:39 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+# Project 4.2 - train and evaluate the proposal classifier on a DTU HPC GPU.
+#   bsub < submit_train.sh
+
+#BSUB -J pothole_cls
+#BSUB -q c02516
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=6GB]"
+#BSUB -W 02:00
+#BSUB -o classifier_%J.out
+#BSUB -e classifier_%J.err
+
+cd ~/02516/project4
+source ~/02516/venv/bin/activate
+
+# 1) main model: ImageNet-pretrained ResNet-18, fine-tuned
+python -u train_classifier.py --backbone resnet18 --epochs 10 --workers 4
+
+# 2) baseline: small CNN trained from scratch (for the report comparison)
+python -u train_classifier.py --backbone simple --epochs 10 --lr 1e-4 --workers 4
+
+# 3) validation-set classification metrics + figures for both
+python -u evaluate_classifier.py --runs resnet18 simple --workers 4
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   6568.74 sec.
+    Max Memory :                                 2343 MB
+    Average Memory :                             1848.29 MB
+    Total Requested Memory :                     24576.00 MB
+    Delta Memory :                               22233.00 MB
+    Max Swap :                                   -
+    Max Processes :                              12
+    Max Threads :                                44
+    Run time :                                   2915 sec.
+    Turnaround time :                            2918 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <classifier_30589714.err> for stderr output of this job.
+

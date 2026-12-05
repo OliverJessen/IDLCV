@@ -1,0 +1,16 @@
+{
+  "backbone": "simple",
+  "pretrained": false,
+  "bbox_reg": true,
+  "crop_size": 224,
+  "context": 0.1,
+  "dropout": 0.3,
+  "neg_ratio": 3.0,
+  "class_weight": 1.0,
+  "epochs": 10,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "bbox_weight": 1.0,
+  "seed": 42
+}
