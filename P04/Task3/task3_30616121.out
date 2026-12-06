@@ -1,0 +1,57 @@
+
+------------------------------------------------------------
+Sender: LSF System <lsfadmin@hpc.dtu.dk>
+Subject: Job 30616121: <task3> in cluster <dcc> Exited
+
+Job <task3> was submitted from host <hpclogin1> by user <s261907> in cluster <dcc> at Sun Dec  6 14:43:55 2026
+Job was executed on host(s) <4*n-62-18-13>, in queue <c02516>, as user <s261907> in cluster <dcc> at Sun Dec  6 14:43:58 2026
+</zhome/f8/b/231940> was used as the home directory.
+</dtu/blackhole/04/231940/IDLCV/P04/Task3> was used as the working directory.
+Started at Sun Dec  6 14:43:58 2026
+Terminated at Sun Dec  6 14:44:03 2026
+Results reported at Sun Dec  6 14:44:03 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+# Submit from the project4 folder:  bsub < submit_task3.sh
+#BSUB -J task3
+#BSUB -q c02516
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -n 4
+#BSUB -R "span[hosts=1]"
+#BSUB -R "rusage[mem=6GB]"
+#BSUB -W 00:30
+#BSUB -o task3_%J.out
+#BSUB -e task3_%J.err
+
+source /dtu/blackhole/04/231940/IDLCV/.venv/bin/activate
+python -u task3.py
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   2.94 sec.
+    Max Memory :                                 -
+    Average Memory :                             -
+    Total Requested Memory :                     24576.00 MB
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              -
+    Max Threads :                                -
+    Run time :                                   5 sec.
+    Turnaround time :                            8 sec.
+
+The output (if any) is above this job summary.
+
+
+
+PS:
+
+Read file <task3_30616121.err> for stderr output of this job.
+
